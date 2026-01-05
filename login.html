@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeWeather | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-container auth-box">
+        <h2 id="login-title">Driver Login</h2>
+        <p id="login-subtitle">Enter your credentials to access live alerts</p>
+        
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="btn-login-submit">Login Now</button>
+        </form>
+        
+        <p class="footer-text">
+            <span id="no-account">Don't have an account?</span> 
+            <a href="#" id="link-register">Register</a>
+        </p>
+
+        <button class="lang-btn-small" onclick="toggleLanguage()">Switch to BM</button>
+    </div>
+
+    <script src="js/lang.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

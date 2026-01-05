@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SafeWeather | Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <h2>Weather Hazard Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('assets/flood.jpg')">
+                <img src="https://images.unsplash.com/photo-1547683905-f686c993aae5?q=80&w=300" alt="Flood">
+                <p>Flash Flood Zone</p>
+            </div>
+            <div class="gallery-item" onclick="openModal('assets/storm.jpg')">
+                <img src="https://images.unsplash.com/photo-1504253163759-c23fccaebb55?q=80&w=300" alt="Storm">
+                <p>Heavy Rain/Storm</p>
+            </div>
+        </div>
+        <button class="btn-primary" onclick="history.back()">Back to Dashboard</button>
+    </div>
+
+    <div id="myModal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01">
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById("myModal").style.display = "block";
+            document.getElementById("img01").src = src;
+        }
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

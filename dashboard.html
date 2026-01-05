@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeWeather | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body onload="checkLang()">
+    <div class="glass-container dashboard-box">
+        <header>
+            <div class="logo">Safe<span>Weather</span></div>
+            <button id="lang-btn" onclick="toggleLanguage()" class="lang-btn">BM</button>
+        </header>
+
+        <section class="user-welcome">
+            <h2 id="greet">Welcome, Driver!</h2>
+            <p id="sub-greet">Your current location's safety status.</p>
+        </section>
+
+        <div class="weather-display" id="weather-card">
+            <div id="status-icon"><i class="fas fa-cloud-sun"></i></div>
+            <h1 id="temp">--°C</h1>
+            <p id="weather-desc">Fetching weather...</p>
+            <div id="risk-badge" class="badge-green">Low Risk</div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <span id="label-wind">Wind Speed</span>
+                <p id="wind-val">-- km/h</p>
+            </div>
+            <div class="info-item">
+                <span id="label-hum">Humidity</span>
+                <p id="hum-val">--%</p>
+            </div>
+        </div>
+
+        <button class="btn-primary full-width" onclick="getWeather()" id="btn-refresh">Refresh Data</button>
+        <div class="extra-features">
+    <button class="btn-print" onclick="window.print()">
+        <i class="fas fa-print"></i> Print Safety Report
+    </button>
+    
+    <button class="btn-secondary full-width" onclick="location.href='gallery.html'">
+        View Hazard Gallery
+    </button>
+</div>
+        <button class="btn-secondary full-width" id="btn-logout" onclick="location.href='index.html'">Logout</button>
+    </div>
+
+    <script src="js/lang.js"></script>
+    <script src="js/weather.js"></script>
+</body>
+</html>
